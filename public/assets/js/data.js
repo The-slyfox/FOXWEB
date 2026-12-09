@@ -333,7 +333,7 @@ window.PROYECTOS = {
     premios: [
       { premio: 'prem.nacional', festival: 'La Toba International Film Festival', anio: '2026' },
       { premio: 'prem.debutante', festival: 'Milton Keynes International Film Festival', anio: '2026' },
-      { premio: 'prem.logro', festival: '7th Art Independent International Film Festival', anio: '' }
+      { premio: 'prem.logro', festival: '7th Art Independent International Film Festival', anio: '2026' }
     ]
 
   },
